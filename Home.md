@@ -1,0 +1,1 @@
+Welcome to the bitcoin-core-config-gen0x000000000000000000000000000000000000000000f91c579d57cad4bc5278ccerator wiki!
